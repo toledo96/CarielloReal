@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cariello Real</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+
+
+<body class="bg-gray-50 text-gray-900">
+
+
+
+    <a target="_blank"
+        href="https://api.whatsapp.com/send?phone=529611918985&text=Hola!%20vengo%20de%20la%20pagina%20y%20quisiera %20informes"
+        class="btn-wsp"> <i class="fa fa-whatsapp"></i> </a>
+
+    <!-- NAVBAR -->
+    <header class="bg-black shadow-sm fixed w-full z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <img src="img/just-logo.jpeg" alt="" width="100px" height="100px">
+
+            <nav class="hidden md:flex gap-6 text-sm text-white">
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#">Ubicación</a>
+                <a href="#">Contacto</a>
+            </nav>
+
+            <button class="border px-4 py-2 rounded-full text-sm text-white">
+                📞 961 191 8985
+            </button>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="pt-30 relative h-[90vh] flex items-center">
+
+        <!-- <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+            class="absolute w-full h-full object-cover"> -->
+        <img src="img/4.jpeg" class="absolute w-full h-full object-cover">
+
+        <div class="absolute inset-0 bg-white/60"></div>
+
+        <div class="relative max-w-6xl mx-auto grid md:grid-cols-2 gap-10 px-6">
+
+            <!-- TEXTO -->
+            <div class="pt-20">
+                <p class="text-sm text-gray-500 mb-2">TU NUEVO HOGAR TE ESPERA</p>
+
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+                    Casas modernas en<br>Tuxtla Gutiérrez
+                </h1>
+
+                <p class="mt-4 text-gray-600">
+                    Te ayudamos a buscar tu proximo hogar con el mejor asesoriamiento
+                </p>
+            </div>
+
+            <!-- FORM -->
+            <form id="form" class="bg-white p-6 rounded-2xl shadow-xl max-w-md ml-auto">
+                <h3 class="text-lg font-semibold">
+                    Recibe información <br>
+                    <span class="text-gray-500 text-sm">sin compromiso</span>
+                </h3>
+
+                <input name="name" required class="w-full mt-4 p-3 border rounded-lg" placeholder="Nombre completo">
+
+                <input name="phone" required class="w-full mt-3 p-3 border rounded-lg" placeholder="Teléfono / WhatsApp">
+
+                <input name="email" required class="w-full mt-3 p-3 border rounded-lg" placeholder="Correo electrónico">
+
+                <button type="submit" class="w-full mt-4 bg-black text-white py-3 rounded-lg">
+                    Recibir asesoría gratis
+                </button>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section id="nosotros" class="py-20 max-w-6xl mx-auto px-6">
+
+        <p class="text-sm text-gray-500 mb-2">POR QUÉ ELEGIRNOS</p>
+
+        <h2 class="text-3xl font-bold mb-10">
+            Te ofrecemos el mejor asesoramiento personalizado<br> y experiencia al buscar tu hogar.
+        </h2>
+
+        <div class="grid md:grid-cols-4 gap-8 text-sm">
+
+            <div>
+                <p class="font-semibold">Honestidad</p>
+                <p class="text-gray-500 mt-2">
+                    Nos importan decir la verdad más que las firmas.
+                </p>
+            </div>
+
+            <div>
+                <p class="font-semibold">Acompañamiento</p>
+                <p class="text-gray-500 mt-2">
+                    Te acompañamos en todo el proceso de buscar tu hogar.
+                </p>
+            </div>
+
+            <div>
+                <p class="font-semibold">Compromiso</p>
+                <p class="text-gray-500 mt-2">
+                    Resolvemos todas tus dudas e inquietudes en cada parte del proceso.
+                </p>
+            </div>
+
+            <div>
+                <p class="font-semibold">Empatia</p>
+                <p class="text-gray-500 mt-2">
+                    Nos ponemos en lugar del cliente y lo ayudamos a escoger el mejor hogar.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="py-20 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+
+        <div>
+            <p class="text-sm text-gray-500">CONOCE TU FUTURO HOGAR</p>
+
+            <h2 class="text-3xl font-bold mt-2">
+                Espacios diseñados<br>para tu familia.
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+            <img class="rounded-xl" src="img/1.jpeg">
+            <img class="rounded-xl" src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e">
+            <img class="rounded-xl" src="img/3.jpeg">
+            <img class="rounded-xl" src="img/2.jpeg">
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-white py-12 border-t">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+
+            <div>
+                <h3 class="text-xl font-semibold">Agenda una visita</h3>
+                <p class="text-gray-500">
+                    Conoce nuestras oportunidades y enamórate.
+                </p>
+            </div>
+
+            <button class="mt-4 md:mt-0 bg-amber-600 text-white px-6 py-3 rounded-lg">
+                Agendar visita →
+            </button>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 bg-gray-100">
+
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-8 text-sm">
+
+            <div>
+                <h3 class="font-bold">CARIELLO REAL</h3>
+                <p class="mt-2 text-gray-500">
+                    Buscamos hogares pensados en tu futuro.
+                </p>
+            </div>
+
+            <div>
+                <p class="font-semibold">Enlaces</p>
+                <ul class="mt-2 text-gray-500">
+                    <li>Inicio</li>
+                    <li>Nosotros</li>
+                    <li>Ubicación</li>
+                </ul>
+            </div>
+
+            <div>
+                <p class="font-semibold">Contacto</p>
+                <p class="mt-2 text-gray-500">961 191 8985</p>
+                <p class="text-gray-500">Tuxtla Gutiérrez</p>
+            </div>
+
+            <div>
+                <p class="font-semibold">Legal</p>
+                <p class="mt-2 text-gray-500">Aviso de privacidad</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    emailjs.init(CONFIG.PUBLIC_KEY);
+
+    document.getElementById("form").addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        emailjs.sendForm(
+            CONFIG.SERVICE_ID,
+            CONFIG.TEMPLATE_ID,
+            this
+        ).then(function () {
+            alert("✅ Mensaje enviado, en breve nos comunicaremos contigo");
+            this.reset();
+        }, function (error) {
+            alert("❌ Error: " + error.text + " Si por alguna razón falla mandar click en el botón de whatsapp");
+        });
+    });
+
+});
+
+</script>
+
+        
+
+
+
+</body>
+
+</html>
